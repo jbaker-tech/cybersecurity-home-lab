@@ -24,3 +24,19 @@ the cybersecurity lab environment from the home network.
 - Lab network is isolated by default
 - Firewall rules explicitly control inter-network traffic
 - Configuration is documented and reproducible
+
+## Final Implementation Design
+
+The lab uses a dedicated Netgate firewall running pfSense to enforce
+network segmentation between home and cybersecurity lab environments.
+
+### Firewall Platform
+- Netgate appliance (pfSense Plus)
+
+### VLAN Design
+- VLAN 10: Home Network (192.168.10.0/24)
+- VLAN 20: Cybersecurity Lab (192.168.20.0/24)
+
+### Enforcement Model
+All inter-VLAN traffic is denied by default. Internet access is permitted
+for both networks. All deny events are logged.
