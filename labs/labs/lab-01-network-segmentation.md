@@ -40,3 +40,12 @@ network segmentation between home and cybersecurity lab environments.
 ### Enforcement Model
 All inter-VLAN traffic is denied by default. Internet access is permitted
 for both networks. All deny events are logged.
+
+### Firewall Hardware
+- Netgate 1100 appliance
+- pfSense Plus (factory image)
+
+### Interface Strategy
+- WAN: ISP modem
+- LAN: 802.1Q VLAN trunk to managed switch
+
